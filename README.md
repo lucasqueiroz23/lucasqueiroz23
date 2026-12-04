@@ -1,6 +1,8 @@
 ### Hi there 👋
 
-I'm a software engineer based in Brazil. I work at [Appmax](https://appmax.com.br), a payments company. I'm deeply interested in distributed systems, computer networks, low-level software, embedded systems, programming paradigms and languages, and software architecture.
+I'm a software engineer based in Brazil. I work at [Appmax](https://appmax.com.br), a payments company. I have a hard-earned B.Sc. in Software Engineering from the [University of Brasília](unb.br).
+
+I'm deeply interested in distributed systems, computer networks and security, low-level software, embedded systems, programming paradigms and languages, and software architecture.
 
 I like to tackle problems I have no idea how to solve.
 
